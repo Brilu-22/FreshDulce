@@ -5,7 +5,7 @@ module.exports = function (api) {
     presets: ['babel-preset-expo'],
     plugins: [
       'nativewind/babel',
-      // Reanimated plugin must be the last plugin
+      // Reanimated plugin must be last!
       'react-native-reanimated/plugin',
     ],
   };
